@@ -1,0 +1,11 @@
+ListingID,Price,Neighborhood,Bedrooms,Bathrooms,SquareFeet,DateListed
+1,2500,Downtown,1,1,550,2025-01-15
+2,3200,Midtown,2,2,850,2025-02-10
+3,1800,Scarborough,1,1,500,2025-01-20
+4,4000,North York,3,2,1200,2025-03-05
+5,2200,Etobicoke,1,1,600,2025-02-15
+6,2800,Downtown,2,1,700,2025-01-30
+7,3500,Midtown,3,2,1000,2025-03-01
+8,1900,Scarborough,1,1,520,2025-02-05
+9,4200,North York,3,3,1300,2025-03-10
+10,2300,Etobicoke,2,1,650,2025-01-25
